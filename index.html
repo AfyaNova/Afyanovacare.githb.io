@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AfyaNova Care Medical Center</title>
+  <meta name="description" content="AfyaNova Care Medical Center – A New Era of Quality Healthcare in Kenya." />
+  <style>
+    body { margin:0; font-family: Arial, Helvetica, sans-serif; color:#1f2937; background:#f8fafc; }
+    header { background:#ffffff; border-bottom:1px solid #e5e7eb; position:sticky; top:0; z-index:50; }
+    .container { max-width:1200px; margin:auto; padding:20px; }
+    .flex { display:flex; align-items:center; justify-content:space-between; }
+    nav a { margin-left:20px; text-decoration:none; color:#1f2937; font-weight:600; }
+    nav a:hover { color:#059669; }
+    .hero { background:linear-gradient(90deg,#059669,#0d9488); color:white; padding:80px 20px; }
+    .hero h1 { font-size:42px; margin-bottom:15px; }
+    .hero p { font-size:18px; margin-bottom:25px; }
+    .btn { background:white; color:#059669; padding:12px 24px; border:none; border-radius:6px; font-weight:bold; cursor:pointer; }
+    .section { padding:70px 20px; }
+    .section h2 { text-align:center; font-size:32px; margin-bottom:40px; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:25px; }
+    .card { background:white; padding:25px; border-radius:12px; box-shadow:0 4px 12px rgba(0,0,0,0.08); }
+    .card h3 { margin-top:0; color:#059669; }
+    form input, form select, form textarea { width:100%; padding:10px; margin-bottom:15px; border-radius:6px; border:1px solid #d1d5db; }
+    form button { width:100%; }
+    footer { background:#0f172a; color:#e5e7eb; text-align:center; padding:20px; font-size:14px; }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="container flex">
+    <div>
+      <strong>AfyaNova Care</strong><br />
+      <small>Medical Center</small>
+    </div>
+    <nav>
+      <a href="#services">Services</a>
+      <a href="#appointment">Appointments</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container">
+    <h1>A New Era of Quality Healthcare</h1>
+    <p>Compassionate, ethical, and affordable medical services for individuals and families in Kenya.</p>
+    <button class="btn" onclick="document.getElementById('appointment').scrollIntoView()">Book Appointment</button>
+  </div>
+</section>
+
+<section id="services" class="section">
+  <h2>Our Services</h2>
+  <div class="container grid">
+    <div class="card">
+      <h3>Medical Consultation</h3>
+      <p>Professional outpatient consultations by licensed clinicians in accordance with Kenya Medical Practitioners and Dentists Council (KMPDC) standards.</p>
+    </div>
+    <div class="card">
+      <h3>Laboratory Services</h3>
+      <p>Basic diagnostic laboratory tests conducted following Ministry of Health and ISO-aligned safety standards.</p>
+    </div>
+    <div class="card">
+      <h3>Pharmacy</h3>
+      <p>Dispensing of quality and approved medicines in line with Pharmacy and Poisons Board (PPB) regulations.</p>
+    </div>
+  </div>
+</section>
+
+<section id="appointment" class="section" style="background:#ffffff;">
+  <h2>Online Appointment Booking</h2>
+  <div class="container" style="max-width:600px;">
+    <form>
+      <input type="text" placeholder="Full Name" required />
+      <input type="tel" placeholder="Phone Number" required />
+      <select required>
+        <option value="">Select Service</option>
+        <option>Consultation</option>
+        <option>Laboratory</option>
+        <option>Pharmacy</option>
+      </select>
+      <input type="date" required />
+      <textarea rows="4" placeholder="Additional Information"></textarea>
+      <button class="btn" type="submit">Submit Appointment Request</button>
+    </form>
+    <p style="font-size:14px; margin-top:10px;">*Appointment requests are confirmed via phone call or SMS.</p>
+  </div>
+</section>
+
+<section id="about" class="section">
+  <h2>About AfyaNova Care</h2>
+  <div class="container" style="max-width:800px; text-align:center;">
+    <p>AfyaNova Care Medical Center is committed to delivering patient-centered healthcare guided by ethical practice, confidentiality, and safety. We operate in compliance with Kenyan healthcare regulations, including data protection under the Data Protection Act (2019).</p>
+  </div>
+</section>
+
+<section id="contact" class="section" style="background:#ffffff;">
+  <h2>Contact Us</h2>
+  <div class="container" style="text-align:center;">
+    <p><strong>Phone:</strong> +254732342814</p>
+    <p><strong>Operating Hours:</strong> Monday – Saturday | 8:00 AM – 6:00 PM</p>
+    <p><strong>Location:</strong> Kenya</p>
+  </div>
+</section>
+
+<footer>
+  © 2025 AfyaNova Care Medical Center. All rights reserved.<br />
+  Licensed and operating in accordance with Kenyan Ministry of Health regulations.
+</footer>
+
+</body>
+</html>
